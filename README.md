@@ -1,7 +1,4 @@
-<!--
-  GitHub Profile README
-  Keep this focused on the work you can demonstrate.
--->
+<!-- GitHub profile README: sunnymehta-glitch -->
 
 <div align="center">
 
@@ -9,15 +6,14 @@
 
 ### Backend Developer | Java · Spring Boot · REST APIs
 
-I build web applications and integrations, and I'm focused on engineering reliable backend services with Java and Spring Boot.
+Building practical web applications and backend services, with a focus on Java, API design, and reliable application architecture.
 
-<p>
-  <a href="https://www.linkedin.com/in/sunny-kumar-048168260">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:sunnymehta8210@gmail.com">Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/sunnymehta-glitch">GitHub</a>
-</p>
+<a href="https://www.linkedin.com/in/sunny-kumar-048168260">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:sunnymehta8210@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
 </div>
 
@@ -25,31 +21,63 @@ I build web applications and integrations, and I'm focused on engineering reliab
 
 ## About
 
-- MCA student with a background in web development and cross-functional professional environments.
-- Experience with frontend development, UI/UX, API integrations, and AI-assisted development workflows.
-- Currently deepening my backend skills with **Java, Spring Boot, SQL, and backend engineering fundamentals**.
-- Interested in building maintainable APIs, solving problems, and understanding how production systems work.
+I'm an MCA student and software developer with experience in web development, UI implementation, API integrations, and cross-functional professional environments.
+
+My current direction is **backend engineering with Java and Spring Boot**. I enjoy understanding how applications work behind the scenes—from API requests and business logic to persistence and service integration.
+
+- Focused on Java, Spring Boot, REST API development, and SQL.
+- Built projects combining backend services, frontend applications, and external integrations.
+- Strengthening foundations in OOP, data structures, databases, testing, and system design.
+
+## Featured Projects
+
+### [Classroom Insight](https://github.com/sunnymehta-glitch/classroom-insight)
+
+**Academic ML platform for student performance estimation**
+
+A multi-service application with a Java/Spring Boot backend, React frontend, and a separate Python ML inference service.
+
+- Designed REST API flows for predictions, history, and outcome recording.
+- Uses Spring Boot, JPA/Hibernate, and H2 for backend persistence.
+- Separates model inference into a Python FastAPI service.
+- Includes Docker Compose-based local orchestration.
+
+**Stack:** Java · Spring Boot · Spring Data JPA · React · TypeScript · Python · FastAPI · Docker
+
+### [Payment Broadcast](https://github.com/sunnymehta-glitch/Payment_dashboard)
+
+**Payment monitoring and notification dashboard**
+
+A full-stack application that receives invoice/payment events and connects them to notification and logging workflows.
+
+- Accepts payment events through webhook and API endpoints.
+- Integrates invoice workflows with Zoho Books.
+- Supports WhatsApp notifications through Twilio.
+- Displays payment information in a React dashboard and supports Google Sheets/CSV logging.
+
+**Stack:** JavaScript · Node.js · Express · React · REST APIs · Webhooks · Twilio · Google Sheets API
+
+---
 
 ## Technical Skills
 
-| Area | Technologies |
-|---|---|
-| **Languages** | Java, JavaScript, SQL |
-| **Backend** | Spring Boot, Spring MVC, REST APIs |
-| **Persistence** | JDBC, JPA, Hibernate, MySQL |
-| **Frontend & Web** | React, Webflow |
-| **Tools** | Git, GitHub, Maven, Postman, Jira |
-| **Fundamentals** | OOP, Data Structures & Algorithms, API Integration |
+**Core:** Java · JavaScript · SQL · OOP · REST APIs
+
+**Backend & Persistence:** Spring Boot · Spring MVC · JDBC · JPA · Hibernate · MySQL
+
+**Frontend & Web:** React · Webflow · HTML · CSS
+
+**Tools:** Git · GitHub · Maven · Postman · Jira · Docker
 
 ## Experience
 
-**Frontend Development & UI/UX**
+**Web Development & UI Implementation**
 
-Worked on responsive web experiences, forms, design implementation, and API integrations using web development and AI-assisted tools.
+Worked on responsive web interfaces, forms, UI implementation, and API integrations, including AI-assisted website development workflows.
 
 **Tata Consultancy Services**
 
-Professional experience in cross-functional, process-driven environments, including issue resolution, documentation, collaboration, and SLA-focused work.
+Professional experience in cross-functional, process-driven environments involving collaboration, issue resolution, documentation, and SLA-focused operations.
 
 ## Education
 
@@ -59,16 +87,19 @@ Guru Ghasidas Vishwavidyalaya
 **Bachelor of Computer Applications (BCA)**  
 Patliputra University
 
-## Current Focus
+## Currently Learning & Improving
 
-- Developing practical Java and Spring Boot applications.
-- Building REST APIs and learning backend application architecture.
-- Strengthening SQL, JPA/Hibernate, testing, and problem-solving fundamentals.
-- Improving code quality through readable, maintainable implementation.
+- Building stronger Java and Spring Boot applications.
+- Designing maintainable REST APIs and service-layer architecture.
+- Improving database design, SQL, JPA/Hibernate, and testing.
+- Practising Data Structures & Algorithms and core system design concepts.
 
-## Let's Connect
+---
 
-I'm interested in connecting with developers, learning from practical engineering work, and contributing to meaningful software projects.
+<div align="center">
 
-- **LinkedIn:** [linkedin.com/in/sunny-kumar-048168260](https://www.linkedin.com/in/sunny-kumar-048168260)
-- **Email:** [sunnymehta8210@gmail.com](mailto:sunnymehta8210@gmail.com)
+**Open to learning, collaboration, and opportunities in backend development.**
+
+[LinkedIn](https://www.linkedin.com/in/sunny-kumar-048168260) · [Email](mailto:sunnymehta8210@gmail.com) · [GitHub](https://github.com/sunnymehta-glitch)
+
+</div>
