@@ -1,67 +1,55 @@
-# Hi, I'm Sunny Kumar 👋
+<!--
+  GitHub Profile README
+  Keep this focused on the work you can demonstrate.
+-->
 
-### Software Developer | Java & Backend Development
+<div align="center">
 
-I’m a software developer and MCA student focused on building reliable backend systems and growing into a strong Java/Spring Boot engineer.
+# Sunny Kumar
 
-My background includes web development, UI/UX, API integrations, and working with AI-assisted development tools. I’m currently strengthening my backend fundamentals through Java, Spring Boot, REST APIs, JPA/Hibernate, SQL, and software engineering practices.
+### Backend Developer | Java · Spring Boot · REST APIs
 
----
+I build web applications and integrations, and I'm focused on engineering reliable backend services with Java and Spring Boot.
 
-## What I'm Focused On
+<p>
+  <a href="https://www.linkedin.com/in/sunny-kumar-048168260">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:sunnymehta8210@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/sunnymehta-glitch">GitHub</a>
+</p>
 
-- Building backend applications with **Java & Spring Boot**
-- Designing and working with **REST APIs**
-- Working with **SQL, JPA & Hibernate**
-- Strengthening **Data Structures & Algorithms**
-- Writing clean, maintainable and testable code
-
----
-
-## Technical Stack
-
-### Languages
-Java • JavaScript • SQL
-
-### Backend
-Spring Boot • Spring MVC • REST APIs • Node.js • Express.js
-
-### Database
-MySQL • JDBC • JPA • Hibernate
-
-### Core
-OOP • Data Structures & Algorithms • API Integration • Webhooks
-
-### Tools
-Git • GitHub • Maven • Postman • Jira
-
-### Frontend
-React.js • Relume AI • Lovable • Circle • Webflow  
+</div>
 
 ---
 
-## Featured Projects
+## About
 
-### PayBroadcast
-**Payment Monitoring & Notification System**
+- MCA student with a background in web development and cross-functional professional environments.
+- Experience with frontend development, UI/UX, API integrations, and AI-assisted development workflows.
+- Currently deepening my backend skills with **Java, Spring Boot, SQL, and backend engineering fundamentals**.
+- Interested in building maintainable APIs, solving problems, and understanding how production systems work.
 
-A payment monitoring application involving invoice tracking, API integrations, webhooks, automated notifications, and third-party service integration.
+## Technical Skills
 
-**Technologies:** React.js, Node.js, REST APIs, Webhooks, Google Sheets API, Twilio, Zoho Books
+| Area | Technologies |
+|---|---|
+| **Languages** | Java, JavaScript, SQL |
+| **Backend** | Spring Boot, Spring MVC, REST APIs |
+| **Persistence** | JDBC, JPA, Hibernate, MySQL |
+| **Frontend & Web** | React, Webflow |
+| **Tools** | Git, GitHub, Maven, Postman, Jira |
+| **Fundamentals** | OOP, Data Structures & Algorithms, API Integration |
 
-→ [View Repository](YOUR_REPOSITORY_LINK)
+## Experience
 
----
+**Frontend Development & UI/UX**
 
-## Professional Experience
+Worked on responsive web experiences, forms, design implementation, and API integrations using web development and AI-assisted tools.
 
-**Frontend Developer & UI/UX Designer — AIVOX**  
-Worked on responsive web experiences, UI/UX design, and AI-assisted website development using modern design and development platforms.
+**Tata Consultancy Services**
 
-**Tata Consultancy Services — Executive**  
-Worked in a structured professional environment involving cross-functional collaboration, issue resolution, process compliance, SLAs, and documentation.
-
----
+Professional experience in cross-functional, process-driven environments, including issue resolution, documentation, collaboration, and SLA-focused work.
 
 ## Education
 
@@ -71,16 +59,16 @@ Guru Ghasidas Vishwavidyalaya
 **Bachelor of Computer Applications (BCA)**  
 Patliputra University
 
----
+## Current Focus
 
-## Currently Building
+- Developing practical Java and Spring Boot applications.
+- Building REST APIs and learning backend application architecture.
+- Strengthening SQL, JPA/Hibernate, testing, and problem-solving fundamentals.
+- Improving code quality through readable, maintainable implementation.
 
-I'm working toward building a stronger Java backend portfolio through practical projects with:
+## Let's Connect
 
-**Java → Spring Boot → REST APIs → JPA/Hibernate → MySQL → Security → Testing**
+I'm interested in connecting with developers, learning from practical engineering work, and contributing to meaningful software projects.
 
----
-
-## Connect
-
-[LinkedIn](www.linkedin.com/in/sunny-kumar-048168260) • [GitHub](https://github.com/sunnymehta-glitch) • [Email](sunnymehta8210@gmail.com)
+- **LinkedIn:** [linkedin.com/in/sunny-kumar-048168260](https://www.linkedin.com/in/sunny-kumar-048168260)
+- **Email:** [sunnymehta8210@gmail.com](mailto:sunnymehta8210@gmail.com)
