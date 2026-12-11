@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="290" viewBox="0 0 720 290" role="img" aria-labelledby="title desc">
+<title id="title">Classroom Insight project illustration</title><desc id="desc">A dashboard illustration showing student performance analytics and an ML prediction flow.</desc>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#14253E"/><stop offset="1" stop-color="#0C1424"/></linearGradient><linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#57D7C1"/><stop offset="1" stop-color="#5CA8F5"/></linearGradient></defs>
+<rect width="720" height="290" rx="20" fill="url(#b)"/><circle cx="625" cy="0" r="160" fill="#235A72" opacity=".22"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif"><text x="34" y="49" fill="#78DCCB" font-size="12" font-weight="700" letter-spacing="2">FEATURED PROJECT / 01</text><text x="34" y="91" fill="#F3F7FC" font-size="30" font-weight="700">Classroom Insight</text><text x="34" y="119" fill="#9EB0C8" font-size="14">Student performance estimation platform</text>
+<rect x="34" y="151" width="652" height="105" rx="13" fill="#101D30" stroke="#30445F"/>
+<rect x="53" y="171" width="119" height="65" rx="7" fill="#172A40"/><rect x="184" y="171" width="119" height="65" rx="7" fill="#172A40"/><rect x="315" y="171" width="119" height="65" rx="7" fill="#172A40"/>
+<text x="67" y="192" fill="#8FA6BF" font-size="10">FRONTEND</text><text x="198" y="192" fill="#8FA6BF" font-size="10">BACKEND</text><text x="329" y="192" fill="#8FA6BF" font-size="10">ML SERVICE</text>
+<text x="67" y="216" fill="#F2F6FC" font-size="14" font-weight="700">React</text><text x="198" y="216" fill="#F2F6FC" font-size="14" font-weight="700">Spring Boot</text><text x="329" y="216" fill="#F2F6FC" font-size="14" font-weight="700">FastAPI</text>
+<path d="M174 204 H181 M177 199 L182 204 L177 209 M305 204 H312 M308 199 L313 204 L308 209" fill="none" stroke="url(#a)" stroke-width="2" stroke-linecap="round"/>
+<rect x="456" y="171" width="211" height="65" rx="7" fill="#132A35"/><text x="472" y="193" fill="#85AFAE" font-size="10">ENGINEERING FOCUS</text><text x="472" y="217" fill="#E9F4F4" font-size="13" font-weight="600">APIs · Persistence · Docker</text></g></svg>
