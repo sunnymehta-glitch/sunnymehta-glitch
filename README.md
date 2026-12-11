@@ -48,30 +48,41 @@ I like working across the full request lifecycle: from the interface and API con
 
 ## Selected work
 
-These are the two projects I'd like visitors to explore first.
+Two projects that show the kind of problems I enjoy working on.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/sunnymehta-glitch/classroom-insight">
-        <img src="./assets/classroom-insight.svg" alt="Classroom Insight — React, Spring Boot and FastAPI architecture" width="100%" />
-      </a>
-      <h3><a href="https://github.com/sunnymehta-glitch/classroom-insight">Classroom Insight ↗</a></h3>
-      <p>Academic ML platform for estimating student performance. A multi-service application with a React interface, Spring Boot API, persistent prediction history, and a separate Python inference service.</p>
-      <p><sub><strong>JAVA</strong> · SPRING BOOT · REACT · TYPESCRIPT · FASTAPI · DOCKER</sub></p>
-      <p><a href="https://github.com/sunnymehta-glitch/classroom-insight">Explore repository →</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/sunnymehta-glitch/Payment_dashboard">
-        <img src="./assets/payment-broadcast.svg" alt="Payment Broadcast — payment webhook and notification workflow" width="100%" />
-      </a>
-      <h3><a href="https://github.com/sunnymehta-glitch/Payment_dashboard">Payment Broadcast ↗</a></h3>
-      <p>Payment monitoring and notification workflow that receives invoice events, processes webhook payloads, sends WhatsApp notifications, and records payment activity.</p>
-      <p><sub><strong>JAVASCRIPT</strong> · NODE.JS · EXPRESS · REACT · WEBHOOKS · TWILIO</sub></p>
-      <p><a href="https://github.com/sunnymehta-glitch/Payment_dashboard">Explore repository →</a></p>
-    </td>
-  </tr>
-</table>
+### 01 / Classroom Insight
+
+<a href="https://github.com/sunnymehta-glitch/classroom-insight">
+  <img src="./assets/classroom-insight.svg" alt="Classroom Insight — React frontend, Spring Boot backend and Python ML service" width="100%" />
+</a>
+
+**Academic ML platform for estimating student performance.**
+
+A multi-service application with a React interface, Spring Boot API, persistent prediction history, and a separate Python inference service.
+
+**Engineering areas:** REST API design · service boundaries · persistence · model inference · Docker orchestration
+
+<sub>JAVA · SPRING BOOT · SPRING DATA JPA · REACT · TYPESCRIPT · FASTAPI · DOCKER</sub>
+
+[Explore the repository →](https://github.com/sunnymehta-glitch/classroom-insight)
+
+---
+
+### 02 / Payment Broadcast
+
+<a href="https://github.com/sunnymehta-glitch/Payment_dashboard">
+  <img src="./assets/payment-broadcast.svg" alt="Payment Broadcast — payment webhook and notification workflow" width="100%" />
+</a>
+
+**Payment monitoring and notification workflow.**
+
+Receives invoice events, processes webhook payloads, sends WhatsApp notifications, and records payment activity through connected services.
+
+**Engineering areas:** webhook handling · third-party integrations · notifications · dashboard workflows · data logging
+
+<sub>JAVASCRIPT · NODE.JS · EXPRESS · REACT · REST APIS · WEBHOOKS · TWILIO</sub>
+
+[Explore the repository →](https://github.com/sunnymehta-glitch/Payment_dashboard)
 
 ## Toolkit
 
@@ -89,9 +100,11 @@ These are the two projects I'd like visitors to explore first.
 
 ## Experience & education
 
-**Tata Consultancy Services** — 2.5 years of professional experience in a structured, cross-functional environment, including collaboration, issue resolution, process execution, and documentation.
+**Tata Consultancy Services — Executive**  
+2.5 years of professional experience in a structured, cross-functional environment, including collaboration, issue resolution, process execution, and documentation.
 
-**Web development** — Experience with responsive interfaces, UI implementation, forms, API integrations, and website development workflows.
+**AIVOX — Frontend Developer & UI/UX Designer**  
+Worked on responsive web experiences, UI implementation, forms, and website development workflows.
 
 **Master of Computer Applications (MCA)** — Guru Ghasidas Vishwavidyalaya  
 **Bachelor of Computer Applications (BCA)** — Patliputra University
