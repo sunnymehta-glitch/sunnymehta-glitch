@@ -1,105 +1,116 @@
-<!-- GitHub profile README: sunnymehta-glitch -->
+<!--
+  SUNNY KUMAR — GITHUB PROFILE
+  Visual system: Midnight / teal / ice.
+-->
 
 <div align="center">
+  <img src="./assets/profile-banner.svg" alt="Sunny Kumar — Building the backend layer. Java, Spring Boot, REST APIs and SQL." width="100%" />
 
-# Sunny Kumar
-
-### Backend Developer | Java · Spring Boot · REST APIs
-
-Building practical web applications and backend services, with a focus on Java, API design, and reliable application architecture.
-
-<a href="https://www.linkedin.com/in/sunny-kumar-048168260">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:sunnymehta8210@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
+  <p>
+    <a href="https://www.linkedin.com/in/sunny-kumar-048168260">
+      <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    &nbsp;
+    <a href="mailto:sunnymehta8210@gmail.com">
+      <img src="https://img.shields.io/badge/EMAIL-333B4F?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/sunnymehta-glitch">
+      <img src="https://img.shields.io/badge/GITHUB-222B3A?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
 </div>
 
 ---
 
 ## About
 
-I'm an MCA student and software developer with experience in web development, UI implementation, API integrations, and cross-functional professional environments.
+I'm a software developer with a background in web development, UI implementation, and API integrations. I'm currently focused on **backend engineering with Java and Spring Boot**—building a stronger understanding of how services, data, and application layers fit together.
 
-My current direction is **backend engineering with Java and Spring Boot**. I enjoy understanding how applications work behind the scenes—from API requests and business logic to persistence and service integration.
+I like working across the full request lifecycle: from the interface and API contract to business logic, persistence, and integrations.
 
-- Focused on Java, Spring Boot, REST API development, and SQL.
-- Built projects combining backend services, frontend applications, and external integrations.
-- Strengthening foundations in OOP, data structures, databases, testing, and system design.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Currently focused on</strong><br/><br/>
+      Java · Spring Boot · REST API design<br/>
+      SQL · JPA / Hibernate<br/>
+      Data Structures & Algorithms
+    </td>
+    <td width="50%" valign="top">
+      <strong>What I bring</strong><br/><br/>
+      Web development experience<br/>
+      API & webhook integrations<br/>
+      Cross-functional delivery experience
+    </td>
+  </tr>
+</table>
 
-## Featured Projects
+## Selected work
 
-### [Classroom Insight](https://github.com/sunnymehta-glitch/classroom-insight)
+These are the two projects I'd like visitors to explore first.
 
-**Academic ML platform for student performance estimation**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sunnymehta-glitch/classroom-insight">
+        <img src="./assets/classroom-insight.svg" alt="Classroom Insight — React, Spring Boot and FastAPI architecture" width="100%" />
+      </a>
+      <h3><a href="https://github.com/sunnymehta-glitch/classroom-insight">Classroom Insight ↗</a></h3>
+      <p>Academic ML platform for estimating student performance. A multi-service application with a React interface, Spring Boot API, persistent prediction history, and a separate Python inference service.</p>
+      <p><sub><strong>JAVA</strong> · SPRING BOOT · REACT · TYPESCRIPT · FASTAPI · DOCKER</sub></p>
+      <p><a href="https://github.com/sunnymehta-glitch/classroom-insight">Explore repository →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sunnymehta-glitch/Payment_dashboard">
+        <img src="./assets/payment-broadcast.svg" alt="Payment Broadcast — payment webhook and notification workflow" width="100%" />
+      </a>
+      <h3><a href="https://github.com/sunnymehta-glitch/Payment_dashboard">Payment Broadcast ↗</a></h3>
+      <p>Payment monitoring and notification workflow that receives invoice events, processes webhook payloads, sends WhatsApp notifications, and records payment activity.</p>
+      <p><sub><strong>JAVASCRIPT</strong> · NODE.JS · EXPRESS · REACT · WEBHOOKS · TWILIO</sub></p>
+      <p><a href="https://github.com/sunnymehta-glitch/Payment_dashboard">Explore repository →</a></p>
+    </td>
+  </tr>
+</table>
 
-A multi-service application with a Java/Spring Boot backend, React frontend, and a separate Python ML inference service.
+## Toolkit
 
-- Designed REST API flows for predictions, history, and outcome recording.
-- Uses Spring Boot, JPA/Hibernate, and H2 for backend persistence.
-- Separates model inference into a Python FastAPI service.
-- Includes Docker Compose-based local orchestration.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,react,js,ts,python,mysql,docker,git,github,postman&perline=7" alt="Technology icons: Java, Spring, Node.js, Express, React, JavaScript, TypeScript, Python, MySQL, Docker, Git, GitHub and Postman" />
+</p>
 
-**Stack:** Java · Spring Boot · Spring Data JPA · React · TypeScript · Python · FastAPI · Docker
+| Area | Technologies |
+|---|---|
+| **Languages** | Java · JavaScript · SQL |
+| **Backend** | Spring Boot · Spring MVC · Node.js · Express · REST APIs |
+| **Data** | MySQL · H2 · JDBC · JPA · Hibernate |
+| **Frontend** | React · HTML · CSS · Webflow |
+| **Tools & practices** | Docker · Git · Maven · Postman · Jira · Webhooks |
 
-### [Payment Broadcast](https://github.com/sunnymehta-glitch/Payment_dashboard)
+## Experience & education
 
-**Payment monitoring and notification dashboard**
+**Tata Consultancy Services** — 2.5 years of professional experience in a structured, cross-functional environment, including collaboration, issue resolution, process execution, and documentation.
 
-A full-stack application that receives invoice/payment events and connects them to notification and logging workflows.
+**Web development** — Experience with responsive interfaces, UI implementation, forms, API integrations, and website development workflows.
 
-- Accepts payment events through webhook and API endpoints.
-- Integrates invoice workflows with Zoho Books.
-- Supports WhatsApp notifications through Twilio.
-- Displays payment information in a React dashboard and supports Google Sheets/CSV logging.
+**Master of Computer Applications (MCA)** — Guru Ghasidas Vishwavidyalaya  
+**Bachelor of Computer Applications (BCA)** — Patliputra University
 
-**Stack:** JavaScript · Node.js · Express · React · REST APIs · Webhooks · Twilio · Google Sheets API
+## What I'm working towards
 
----
-
-## Technical Skills
-
-**Core:** Java · JavaScript · SQL · OOP · REST APIs
-
-**Backend & Persistence:** Spring Boot · Spring MVC · JDBC · JPA · Hibernate · MySQL
-
-**Frontend & Web:** React · Webflow · HTML · CSS
-
-**Tools:** Git · GitHub · Maven · Postman · Jira · Docker
-
-## Experience
-
-**Web Development & UI Implementation**
-
-Worked on responsive web interfaces, forms, UI implementation, and API integrations, including AI-assisted website development workflows.
-
-**Tata Consultancy Services**
-
-Professional experience in cross-functional, process-driven environments involving collaboration, issue resolution, documentation, and SLA-focused operations.
-
-## Education
-
-**Master of Computer Applications (MCA)**  
-Guru Ghasidas Vishwavidyalaya
-
-**Bachelor of Computer Applications (BCA)**  
-Patliputra University
-
-## Currently Learning & Improving
-
-- Building stronger Java and Spring Boot applications.
-- Designing maintainable REST APIs and service-layer architecture.
-- Improving database design, SQL, JPA/Hibernate, and testing.
-- Practising Data Structures & Algorithms and core system design concepts.
+- Building production-minded Java and Spring Boot applications.
+- Writing well-structured REST APIs with validation and predictable error handling.
+- Improving database design, testing, and maintainability.
+- Strengthening DSA and core system design fundamentals.
 
 ---
 
 <div align="center">
-
-**Open to learning, collaboration, and opportunities in backend development.**
-
-[LinkedIn](https://www.linkedin.com/in/sunny-kumar-048168260) · [Email](mailto:sunnymehta8210@gmail.com) · [GitHub](https://github.com/sunnymehta-glitch)
-
+  <strong>Interested in building useful software and learning from good engineering teams.</strong>
+  <br/><br/>
+  <a href="https://www.linkedin.com/in/sunny-kumar-048168260">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:sunnymehta8210@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/sunnymehta-glitch">GitHub</a>
 </div>
