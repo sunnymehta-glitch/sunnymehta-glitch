@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="290" viewBox="0 0 720 290" role="img" aria-labelledby="title desc">
+<title id="title">Payment Broadcast project illustration</title><desc id="desc">A payment dashboard illustration showing webhook events, backend processing, and notification integrations.</desc>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#19243D"/><stop offset="1" stop-color="#111528"/></linearGradient><linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#E8B96B"/><stop offset="1" stop-color="#E58C78"/></linearGradient></defs>
+<rect width="720" height="290" rx="20" fill="url(#b)"/><circle cx="640" cy="10" r="165" fill="#8A533B" opacity=".16"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif"><text x="34" y="49" fill="#E9BD7D" font-size="12" font-weight="700" letter-spacing="2">FEATURED PROJECT / 02</text><text x="34" y="91" fill="#F7F5F2" font-size="30" font-weight="700">Payment Broadcast</text><text x="34" y="119" fill="#B6B6C7" font-size="14">Payment monitoring &amp; notification workflow</text>
+<rect x="34" y="151" width="652" height="105" rx="13" fill="#191D31" stroke="#46445A"/>
+<rect x="53" y="171" width="119" height="65" rx="7" fill="#29263A"/><rect x="184" y="171" width="119" height="65" rx="7" fill="#29263A"/><rect x="315" y="171" width="119" height="65" rx="7" fill="#29263A"/>
+<text x="67" y="192" fill="#B3A9B8" font-size="10">INCOMING</text><text x="198" y="192" fill="#B3A9B8" font-size="10">PROCESSING</text><text x="329" y="192" fill="#B3A9B8" font-size="10">NOTIFY</text>
+<text x="67" y="216" fill="#F6F1EB" font-size="14" font-weight="700">Webhooks</text><text x="198" y="216" fill="#F6F1EB" font-size="14" font-weight="700">Node.js</text><text x="329" y="216" fill="#F6F1EB" font-size="14" font-weight="700">Twilio</text>
+<path d="M174 204 H181 M177 199 L182 204 L177 209 M305 204 H312 M308 199 L313 204 L308 209" fill="none" stroke="url(#a)" stroke-width="2" stroke-linecap="round"/>
+<rect x="456" y="171" width="211" height="65" rx="7" fill="#302838"/><text x="472" y="193" fill="#BDA69B" font-size="10">INTEGRATIONS</text><text x="472" y="217" fill="#F5EAE5" font-size="13" font-weight="600">Zoho · Sheets · WhatsApp</text></g></svg>
